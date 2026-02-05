@@ -1,0 +1,139 @@
+MACHINE LEARNING MODELING SUMMARY
+==================================================
+
+YIELD-ONLY MODELS
+------------------------------
+Linear Regression:
+  R²: 0.1363
+  RMSE: 461.20
+  MAE: 299.96
+  CV R²: 0.0988 ± 0.0354
+
+Ridge Regression:
+  R²: 0.1364
+  RMSE: 461.20
+  MAE: 299.87
+  CV R²: 0.0989 ± 0.0354
+
+Lasso Regression:
+  R²: 0.1374
+  RMSE: 460.92
+  MAE: 298.81
+  CV R²: 0.1013 ± 0.0339
+
+Random Forest:
+  R²: 0.0532
+  RMSE: 482.90
+  MAE: 273.29
+  CV R²: 0.0116 ± 0.0829
+
+Gradient Boosting:
+  R²: -0.0201
+  RMSE: 501.24
+  MAE: 289.18
+  CV R²: 0.0047 ± 0.0601
+
+SVR:
+  R²: -0.1218
+  RMSE: 525.62
+  MAE: 173.62
+  CV R²: -0.1251 ± 0.0218
+
+GHG-ONLY MODELS
+------------------------------
+Linear Regression:
+  Average R²: 0.7358
+  Average RMSE: 143.91
+  Average MAE: 113.05
+    co2_emissions: R²=0.8747
+    n2o_emissions: R²=0.9332
+    ch4_emissions: R²=0.2145
+    ghg_equivalent: R²=0.9208
+
+Ridge Regression:
+  Average R²: 0.7358
+  Average RMSE: 143.90
+  Average MAE: 113.10
+    co2_emissions: R²=0.8747
+    n2o_emissions: R²=0.9332
+    ch4_emissions: R²=0.2147
+    ghg_equivalent: R²=0.9207
+
+Lasso Regression:
+  Average R²: 0.5040
+  Average RMSE: 144.04
+  Average MAE: 113.12
+    co2_emissions: R²=0.8749
+    n2o_emissions: R²=0.2233
+    ch4_emissions: R²=-0.0030
+    ghg_equivalent: R²=0.9207
+
+Random Forest:
+  Average R²: 0.6371
+  Average RMSE: 220.57
+  Average MAE: 163.20
+    co2_emissions: R²=0.7441
+    n2o_emissions: R²=0.8426
+    ch4_emissions: R²=0.1729
+    ghg_equivalent: R²=0.7886
+
+Gradient Boosting:
+  Average R²: 0.7288
+  Average RMSE: 182.06
+  Average MAE: 140.40
+    co2_emissions: R²=0.8196
+    n2o_emissions: R²=0.9248
+    ch4_emissions: R²=0.3106
+    ghg_equivalent: R²=0.8601
+
+SVR:
+  Average R²: 0.2731
+  Average RMSE: 456.58
+  Average MAE: 367.87
+    co2_emissions: R²=0.0154
+    n2o_emissions: R²=0.8567
+    ch4_emissions: R²=0.2091
+    ghg_equivalent: R²=0.0113
+
+COMBINED MODELS
+------------------------------
+Linear Regression:
+  Average R²: 0.6159
+  Average RMSE: 207.37
+  Average MAE: 150.43
+    yield_kg_ha: R²=0.1363
+    co2_emissions: R²=0.8747
+    n2o_emissions: R²=0.9332
+    ch4_emissions: R²=0.2145
+    ghg_equivalent: R²=0.9208
+
+Ridge Regression:
+  Average R²: 0.6159
+  Average RMSE: 207.36
+  Average MAE: 150.45
+    yield_kg_ha: R²=0.1364
+    co2_emissions: R²=0.8747
+    n2o_emissions: R²=0.9332
+    ch4_emissions: R²=0.2147
+    ghg_equivalent: R²=0.9207
+
+Random Forest:
+  Average R²: 0.5174
+  Average RMSE: 274.33
+  Average MAE: 192.39
+    yield_kg_ha: R²=0.0395
+    co2_emissions: R²=0.7422
+    n2o_emissions: R²=0.8399
+    ch4_emissions: R²=0.1781
+    ghg_equivalent: R²=0.7873
+
+Gradient Boosting:
+  Average R²: 0.5790
+  Average RMSE: 245.89
+  Average MAE: 170.15
+    yield_kg_ha: R²=-0.0201
+    co2_emissions: R²=0.8196
+    n2o_emissions: R²=0.9248
+    ch4_emissions: R²=0.3106
+    ghg_equivalent: R²=0.8601
+

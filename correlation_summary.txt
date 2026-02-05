@@ -1,0 +1,10 @@
+CORRELATION ANALYSIS SUMMARY
+==================================================
+
+Total variable pairs: 406
+Mean absolute correlation: 0.052
+Median absolute correlation: 0.023
+Strong correlations (|r| > 0.7): 5
+Moderate correlations (0.5 < |r| <= 0.7): 3
+Weak correlations (0.3 < |r| <= 0.5): 9
+Very weak correlations (|r| <= 0.3): 389
